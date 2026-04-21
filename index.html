@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Princess Cathyrine Roxas, LPT | Medical Billing Portfolio</title>
+    <style>
+        :root {
+            --primary: #00A896;    /* Subtle Turquoise */
+            --accent: #D4AF37;     /* Soft Gold */
+            --nature: #4F7942;     /* Botanical Green */
+            --slate: #2D3436;      /* Professional Slate */
+            --bg-soft: #FAFAFA;    /* The non-white subtle background */
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-soft);
+            color: var(--slate);
+            padding: 100px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 850px;
+            background: white;
+            padding: 80px;
+            border-radius: 4px; /* Sharp, professional corners */
+            box-shadow: 0 40px 100px rgba(0,0,0,0.03); /* Almost invisible shadow */
+            position: relative;
+        }
+
+        /* The "One" subtle gold touch - a thin top bar */
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent), var(--nature));
+            opacity: 0.6;
+        }
+
+        header {
+            margin-bottom: 80px;
+            border-bottom: 1px solid #F0F0F0;
+            padding-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .tagline {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        section { margin-bottom: 60px; }
+
+        h2 {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #AAA; /* Very subtle heading */
+            margin-bottom: 25px;
+        }
+
+        .content-text {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            font-weight: 400;
+            color: var(--slate);
+        }
+
+        /* Clean, horizontal list for skills */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 10px;
+        }
+
+        .skill-item {
+            font-size: 0.95rem;
+            font-weight: 500;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        /* Subtle gold underline on hover */
+        .skill-item::after {
+            content: "";
+            position: absolute;
+            bottom: 0; left: 0;
+            width: 0; height: 1px;
+            background: var(--accent);
+            transition: 0.4s;
+        }
+
+        .skill-item:hover::after { width: 100%; }
+
+        .project-card {
+            padding: 30px;
+            background: #fdfdfd;
+            border: 1px solid #F0F0F0;
+            transition: 0.3s ease;
+            text-decoration: none;
+            display: block;
+        }
+
+        .project-card:hover {
+            border-color: var(--nature);
+            transform: translateY(-2px);
+        }
+
+        /* Minimalist Form */
+        form { margin-top: 40px; }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px 0;
+            border: none;
+            border-bottom: 1px solid #EEE;
+            font-size: 1rem;
+            margin-bottom: 20px;
+            transition: 0.3s;
+            background: transparent;
+        }
+
+        input:focus { outline: none; border-bottom-color: var(--primary); }
+
+        button {
+            background: var(--slate);
+            color: white;
+            padding: 14px 35px;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        button:hover { background: var(--primary); }
+
+        /* THE NAVIGATION SPACE FIX */
+        .nav-links { 
+            margin-top: 40px; 
+            display: flex; 
+            gap: 60px; /* This creates the massive space you want */
+            padding-bottom: 20px;
+            border-bottom: 1px solid #EEE;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary-deep);
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            color: var(--accent-gold);
+        }
+
+        /* This targets the negative space below the links */
+        .nav-links {
+            padding-bottom: 50px; /* Controls the gap size */
+            position: relative;
+            border-bottom: 1px solid #F0F0F0; /* Adds a clean, professional divider */
+            margin-bottom: 50px;
+        }
+
+        .linkedin-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 40px 20px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Princess Cathyrine Roxas, LPT </h1>
+            <p class="tagline">Head of Engagement | English Specialist | Medical Billing Specialist</p>
+
+            <div class="nav-links">
+                <a href="https://www.linkedin.com/in/princess-cathyrine-roxas/" target="_blank" class="btn">LinkedIn Profile</a>
+                <a href="https://canva.link/h1uxf9s1mrfevaf" target="_blank" class="btn btn-alt">View Visual Portfolio</a>
+            </div>
+          
+            <div style="margin: 40px 0; border-left: 1px solid #EEE; padding-left: 20px;">
+        <p style="font-style: italic; color: #636E72; font-size: 0.9rem;">
+            "Mindset is the engine; technical precision is the fuel."
+        </p>
+    </div>
+
+        </header>
+
+        <section id="about">
+            <h2>The Strategic Pivot</h2>
+            <p class="content-text">
+                As the <strong>Head of the Engagement Team</strong> and a seasoned <strong>English Specialist</strong>, my career has been defined by two things: technical precision and the refusal to leave a task unfinished. I don’t just manage workflows; I ensure they produce results.
+                <br><br>
+                I am now applying this leadership mindset to <strong>Medical Billing</strong>. I understand that the revenue cycle isn't just about data entry, it’s about the "Engagement" required to resolve denials and the "English Mastery" needed to communicate effectively and efficiently write appeals. I’m here because I believe <strong>mindset is the differentiator</strong> between a pending claim and a paid one.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>High-Level Transferred Skills</h2>
+            <div class="skills-list">
+                <span class="skill-item">Strategic Engagement & Follow-up</span>
+                <span class="skill-item">Executive Account Management</span>
+                <span class="skill-item">Advanced Technical Writing (Appeals)</span>
+                <span class="skill-item">Revenue Cycle Foundations</span>
+                <span class="skill-item">HIPAA Compliance Mindset</span>
+                <span class="skill-item">Analytical Problem Solving</span>
+            </div>
+        </section>
+
+        <section id="vision">
+            <h2>Why I Don't Give Up</h2>
+            <div class="project-card">
+                <h3>Mindset Matters: The Billing Engine</h3>
+                <p class="content-text" style="font-size: 1rem;">
+                    During my time as a Team Head, I learned that a process is only as strong as the grit of the person running it. In Medical Billing, I view a denial not as a 'no,' but as a puzzle that requires more precise engagement. I am bridging my leadership background with specialized billing training to ensure every claim is handled with genuine care and attention to detail.
+                </p>
+                <a href="https://linkedin.com/in/YOURPROFILE" class="linkedin-link">View my "Mindset" Philosophy on LinkedIn &rarr;</a>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Ready for the Challenge</h2>
+            <p class="content-text" style="font-size: 1rem; margin-bottom: 20px;">
+                I am looking for a healthcare provider or billing company that needs a <strong>results-oriented professional</strong>. If you have complex claims that require persistence and a sharp eye for detail, let’s talk about how my background can help your practice.
+            </p>
+            <form action="https://formspree.io/f/YOUR-ID" method="POST">
+                <input type="text" name="name" placeholder="Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <textarea name="message" placeholder="How can my 'Head of Engagement' mindset support your team?" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <footer style="margin-top: 60px; text-align: center; color: #CCC; font-size: 0.8rem;">
+            <p>&copy; 2026 | PCathyrineroxas-byte Portfolio | Persistence in every line of code.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
